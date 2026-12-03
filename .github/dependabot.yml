@@ -7,6 +7,8 @@ updates:
       day: monday
       time: '06:00'
       timezone: Europe/Amsterdam
+    cooldown:
+      default-days: 7
     open-pull-requests-limit: 5
     groups:
       development-dependencies:
@@ -23,6 +25,8 @@ updates:
       day: monday
       time: '06:30'
       timezone: Europe/Amsterdam
+    cooldown:
+      default-days: 7
     open-pull-requests-limit: 3
     groups:
       github-actions:
